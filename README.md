@@ -77,3 +77,25 @@ curl -X GET 'http://127.0.0.1:8000/models/<id>'
 ```
 
 ---
+
+##  Earthly CI
+The CI/CD for this project uses earthly.dev, so you'll need that and docker installed.
+
+If you'd like to test the CI in one go:
+
+
+```bash
+earthly +ci
+```
+
+Or the individual steps one at a time:
+```bash
+# for unit test
+earthly +test
+
+# for lint test
+earthly +lint
+
+# for format check
+earthly +format-check
+```
