@@ -1,0 +1,10 @@
+# Virtual environments (Python)
+/sas-project/
+
+# OS and Editor specific
+.DS_Store
+.vscode/
+.idea/
+*.suo
+*.user
+.pytest_cache
